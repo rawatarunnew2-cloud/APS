@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAPS</title>
+    <link rel="stylesheet" href="../CSS/home.CSS">
+</head>
+<body>
+
+    
+
+
+
+
+    <div class="logo-heading">
+        <img src="../image/Army-Public-School-Logo-227x300.png" alt="School Logo">
+        <span>
+            JUNIOR ARMY PUBLIC SCHOOL RAIWALA<br>
+            "A Foundation Block of APS Raiwala"
+        </span>
+        <div class="menu-dropdown">
+            <button class="menu-btn" onclick="toggleMenu()">MENU</button>
+            <div class="menu-content" id="menuContent">
+                
+                <a href="about.html"target="_blank">About Us</a>
+                <a href="../html/Admissions.html" target="_blank">Admissions</a>
+                <a href="../html/Academics.html"target="_blank">Academics</a>
+                <a href="../html/Corricular.html"target="_blank">Co-Curricular</a>
+                <a href="../html/SocialResponsibility.html"target="_blank">Social Responsibility</a>
+                <a href="../html/Contact.html"target="_blank">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+
+    
+
+<div style="width:100%;margin:0;padding:0;">
+    <img src="../image/building.png" alt="School Building" style="width:100%;display:block;">
+
+    <div class="image-hero"></div>
+    
+    <div class="image-text">
+    <span class="moving-text">Welcome to Junior Army Public School Raiwala</span>
+</div>
+</div>
+
+   <!-- Life at Junior APS Carousel -->
+<div class="life-aps-box">
+    <h2>Life at Junior APS</h2>
+    <div class="carousel-container">
+        <button class="carousel-arrow left" onclick="moveCarousel(-1)">&#8592;</button>
+        <div class="carousel-track">
+            <div class="carousel-images">
+                <img src="../image/10.jpeg" alt="Life 1">
+                <img src="../image/9.jpeg" alt="Life 2">
+                <img src="../image/8.jpeg" alt="Life 3">
+                <img src="../image/7.jpeg" alt="Life 4">
+                <img src="../image/6.jpeg" alt="Life 5">
+                <img src="../image/5.jpeg" alt="Life 6">
+                <img src="../image/4.jpeg" alt="Life 7">
+                <img src="../image/3.jpeg" alt="Life 8">
+                <img src="../image/2.jpeg" alt="Life 9">
+                <img src="../image/1.jpeg" alt="Life 10">
+            </div>
+        </div>
+        <button class="carousel-arrow right" onclick="moveCarousel(1)">&#8594;</button>
+    </div>
+</div>
+
+
+<div class="important-links-box">
+    <span class="important-links-title">Important Govt websites:</span>
+    <span class="important-links-moving">
+        <a href="https://cbse.gov.in/" target="_blank">CBSE</a> |
+        <a href="https://apsdigicamp.com/" target="_blank">APS Digicamp</a> |
+        <a href="https://scholarships.gov.in/" target="_blank">National Scholarships</a> |
+        <a href="https://education.gov.in/" target="_blank">Education Ministry</a>
+    </span>
+</div>
+
+<footer class="school-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="../image/Army-Public-School-Logo-227x300.png" alt="School Logo" style="height:60px;">
+            </div>
+            <div class="footer-details">
+                <strong>Army Public School, Raiwala</strong><br>
+                Military Station Raiwala, Raiwala Cantt, Dehradun, Uttarakhand, India, Pin Code 249205.<br>
+                Phone (Office): 0135-2482023 &nbsp;|&nbsp; Mobile: 8449712023<br>
+                Email: <a href="mailto:apsraiwala@gmail.com">apsraiwala@gmail.com</a><br>
+                Website: <a href="http://www.apsraiwala.edu.in" target="_blank">www.apsraiwala.edu.in</a>
+            </div>
+            <div class="footer-copyright">
+                &copy; 2025 Army Public School Raiwala. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById('menuContent');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+        // Optional: Close menu if clicked outside
+        document.addEventListener('click', function(event) {
+            var menu = document.getElementById('menuContent');
+            var btn = document.querySelector('.menu-btn');
+            if (!menu.contains(event.target) && !btn.contains(event.target)) {
+                menu.style.display = 'none';
+            }
+        });
+    </script>
+
+    <script>
+let currentIndex = 0;
+const imagesToShow = 3;
+const images = document.querySelectorAll('.carousel-images img');
+const totalImages = images.length;
+
+function moveCarousel(direction) {
+    currentIndex += direction;
+    if (currentIndex < 0) currentIndex = 0;
+    if (currentIndex > totalImages - imagesToShow) currentIndex = totalImages - imagesToShow;
+    document.querySelector('.carousel-images').style.transform =
+        `translateX(-${currentIndex * 212}px)`;
+}
+
+// Optional: Reset carousel on window resize
+window.addEventListener('resize', () => moveCarousel(0));
+</script>  
+
+
+</body>
+</html>

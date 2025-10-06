@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+   
+    <title>Co-Curricular</title>
+    <link rel="stylesheet" href="../CSS/home.CSS">
+</head>
+<body>
+    <div class="logo-heading">
+        <div class="logo-title">
+            <img src="../image/Army-Public-School-Logo-227x300.png" alt="School Logo">
+            <span>
+                JUNIOR ARMY PUBLIC SCHOOL RAIWALA<br>
+                "A Foundation Block of APS Raiwala"
+            </span>
+        </div>
+        <div class="menu-dropdown">
+            <button class="menu-btn" onclick="toggleMenu()">
+                MENU
+                <span class="menu-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+            <div class="menu-content" id="menuContent">
+                <a href="#">About Us</a>
+                <a href="Admissions.html">Admissions</a>
+                <a href="Academics.html">Academics</a>
+                <a href="Corricular.html">Co-Curricular</a>
+                <a href="#">Social Responsibility</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </div>
+    <div style="max-width:800px;margin:40px auto 0 auto;padding:24px;background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+        <h2>Co-Curricular</h2>
+        <p>
+            <strong>Co-Curricular Activities at APS Raiwala: </strong>
+        </p>
+        <ul>
+            <li>Sports & Games:- Outdoor sports: football, basketball, volleyball, handball, kho-kho, etc. 
+                                    Indoor games: carrom, chess etc.</li>
+            <li>NCC (National Cadet Corps):- Introduced in APS Raiwala since 2018. About 100 cadets are enrolled..</li>
+            <li>Excursions & Adventure Tours:- Structured field visits and education trips as part of the school calendar.</li>
+           <li>Annual Functions & Exhibitions:- Science Exhibitions, Craft Exhibitions. Annual Day, Sports Day.</li>
+           <li>Arts, Dance, Singing Competitions:-Opportunities are provided through dance, singing competitions etc.</li>
+           <li>Library & Learning Resource Center:- Library with over 5,000 books, periodicals, newspapers.E-Library section for accessing online books & resources.</li>
+           
+    
+            
+
+
+        </ul>
+        
+    </div>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById('menuContent');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+        document.addEventListener('click', function(event) {
+            var menu = document.getElementById('menuContent');
+            var btn = document.querySelector('.menu-btn');
+            if (!menu.contains(event.target) && !btn.contains(event.target)) {
+                menu.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

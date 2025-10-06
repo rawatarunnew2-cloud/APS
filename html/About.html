@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - JPS</title>
+    <link rel="stylesheet" href="../CSS/home.CSS">
+</head>
+<body>
+    <div class="logo-heading">
+        <div class="logo-title">
+            <img src="../image/Army-Public-School-Logo-227x300.png" alt="School Logo">
+            <span>
+                JUNIOR ARMY PUBLIC SCHOOL RAIWALA<br>
+                "A Foundation Block of APS Raiwala"
+            </span>
+        </div>
+        <div class="menu-dropdown">
+            <button class="menu-btn" onclick="toggleMenu()">
+                MENU
+                <span class="menu-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+            <div class="menu-content" id="menuContent">
+                <a href="../html/About.html">About Us</a>
+                <a href="../html/Admissions.html">Admissions</a>
+                <a href="../html/Academics.html">Academics</a>
+                <a href="#">Co-Curricular</a>
+                <a href="#">Social Responsibility</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </div>
+    <div style="max-width:800px;margin:40px auto 0 auto;padding:24px;background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+        
+        
+        <h2>About Us</h2>
+
+        <div class="about-image-box" style="text-align:center; margin:32px 0;">
+    <img src="../image/happy kids.png" alt="Happy Kids" style="max-width:100%; height:auto; border-radius:16px; box-shadow:0 4px 18px rgba(0,0,0,0.12);">
+    
+</div>
+        <p>
+            <strong>Army Public School, Raiwala: At a Glance:</strong>
+</p>
+
+        
+<p>
+            Army School Raiwala established in 1981 is a Senior Seconday Co-Educational CBSE affiliated institution. Primarily catering to the wards of Defense personnels, it also welcomes children of civilains. With the changes in modern techniques of education APS Raiwala is trying to keep pace with the ever changing trend. We at APS Raiwala strive to give freedom of expression to the child’s inherent talents.
+        </p>
+        <p>
+            <p><strong>School Motto: “Truth is God”</strong></p>
+
+Truth is not merely telling the facts about what you see or hear or know. These are temporal truths. Facts relate to momentary appearances. Truth relates to unchanging reality. In its full sense, Truth can be applied only to what comes out of your heart in its pure and unsullied form as the voice of conscience
+
+When you seek the truth, you are seeking God. Truth is God. Truth exists; so too, God exists. Truth must be considered as life giving as breath itself. just as a person with no breath in him becomes useless, life without Truth is useless and becomes a dwelling place of strife and grief. Believe that there is nothing greater than Truth; more precious, nothing more sweeter and nothing more lasting.
+        </p>
+        
+    </div>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById('menuContent');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
+        document.addEventListener('click', function(event) {
+            var menu = document.getElementById('menuContent');
+            var btn = document.querySelector('.menu-btn');
+            if (!menu.contains(event.target) && !btn.contains(event.target)) {
+                menu.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
